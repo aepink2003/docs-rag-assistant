@@ -1,0 +1,20 @@
+[
+  {"question": "What is a where-used lookup?", "doc": "bill_of_materials.md"},
+  {"question": "Why might a change order be rejected?", "doc": "change_control.md"},
+  {"question": "What does an engineering change order list?", "doc": "change_control.md"},
+  {"question": "What does profiling report for each column?", "doc": "data_validation.md"},
+  {"question": "How does the interquartile range rule flag outliers?", "doc": "data_validation.md"},
+  {"question": "What should a pipeline do with a bad row?", "doc": "data_validation.md"},
+  {"question": "What does ETL stand for?", "doc": "etl_pipelines.md"},
+  {"question": "What is an incremental load?", "doc": "etl_pipelines.md"},
+  {"question": "What does it mean for a pipeline to be idempotent?", "doc": "etl_pipelines.md"},
+  {"question": "What happens when a test fails in CI?", "doc": "continuous_integration.md"},
+  {"question": "Why do teams use Docker containers?", "doc": "continuous_integration.md"},
+  {"question": "What does test coverage measure?", "doc": "continuous_integration.md"},
+  {"question": "What should a KPI definition include?", "doc": "dashboards_and_kpis.md"},
+  {"question": "Which chart type shows trends over time?", "doc": "dashboards_and_kpis.md"},
+  {"question": "What problems commonly appear in BOM data?", "doc": "bill_of_materials.md"},
+  {"question": "What is the capital of France?", "doc": null},
+  {"question": "How do I bake sourdough bread?", "doc": null},
+  {"question": "Who won the most recent soccer world cup?", "doc": null}
+]
